@@ -17,7 +17,7 @@
 <!-- 👋 INTRO -->
 
 <h1 align="center">
-  Hey there, I'm [YOUR_NAME] 👋
+  Hey there, I'm Harsh Kothari 👋
 </h1>
 
 <p align="center">
