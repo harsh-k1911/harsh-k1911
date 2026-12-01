@@ -24,9 +24,9 @@ Upload this README.md together with the assets/ directory.
 <p align="center">
   <a href="https://example.com/portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/button-portfolio-light.svg"><img src="./assets/button-portfolio-dark.svg" width="132" height="36" alt="Visit my portfolio"></picture></a>
   &nbsp;
-  <a href="https://example.com/linkedin"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/button-linkedin-light.svg"><img src="./assets/button-linkedin-dark.svg" width="132" height="36" alt="Connect on LinkedIn"></picture></a>
+  <a href="https://www.linkedin.com/in/harshkotharidev/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/button-linkedin-light.svg"><img src="./assets/button-linkedin-dark.svg" width="132" height="36" alt="Connect on LinkedIn"></picture></a>
   &nbsp;
-  <a href="mailto:hello@example.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/button-email-light.svg"><img src="./assets/button-email-dark.svg" width="132" height="36" alt="Send me an email"></picture></a>
+  <a href="harsh.kothari1911@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/button-email-light.svg"><img src="./assets/button-email-dark.svg" width="132" height="36" alt="Send me an email"></picture></a>
 </p>
 
 ## `~/about`
